@@ -14,9 +14,9 @@ This wiki is intended to be open and useful to:
 - Anyone exploring our company culture and initiatives
 
 ### 📌 Key Sections (so far)
-- **Employee KPI Self-Assessment** – A structured guide to help our team reflect and grow professionally 
-- **Lifestyle & Wellness Goals** – A space for setting personal health and wellness intentions
-- (More coming soon...)
+- [**Employee KPI Self-Assessment**](https://github.com/TTD-Consulting/home/wiki/Employee-KPI's) – A structured guide to help our team reflect and grow professionally  
+- **Lifestyle & Wellness Goals** – A space for setting personal health and wellness intentions  
+- *(More coming soon...)*
 
 ---
 
@@ -46,4 +46,3 @@ _"Leave the codebase cleaner than you found it, and your shoes at the door."_
 
 We’re a full-stack software consulting company based in South Africa, building scalable, impactful software with a human touch.  
 Learn more: [https://www.ttdconsulting.net](https://www.ttdconsulting.net)
-
