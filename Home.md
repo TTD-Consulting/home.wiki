@@ -13,10 +13,11 @@ This wiki is intended to be open and useful to:
 - Clients and partners who want to understand our standards  
 - Anyone exploring our company culture and initiatives  
 
-### 📌 Key Sections (so far)
-- [**Employee KPI Self-Assessment**](https://github.com/TTD-Consulting/home/wiki/Employee-KPI's) – A structured guide to help our team reflect and grow professionally  
-- [**Coding Standards**](https://github.com/TTD-Consulting/home/wiki/Coding-Standards) – Our guidelines for writing clean, consistent, and maintainable code  
-- **Lifestyle & Wellness Goals** – A space for setting personal health and wellness intentions  
+### 📌 Key Sections
+- [**All Employee KPI Self-Assessment**](https://github.com/TTD-Consulting/home/wiki/All-Employee-KPI's) – Universal KPI guide for every team member  
+- [**Developer KPI Self-Assessment**](https://github.com/TTD-Consulting/home/wiki/Developer-KPI's) – Additional KPIs for engineering roles  
+- [**Tester KPI Self-Assessment**](https://github.com/TTD-Consulting/home/wiki/Tester-KPI's) – Tailored KPIs for QA and testing professionals  
+- [**Coding Standards**](https://github.com/TTD-Consulting/home/wiki/Coding-Standards) – Guidelines for writing clean, consistent, and maintainable code  
 - *(More coming soon...)*
 
 ---
